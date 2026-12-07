@@ -5,7 +5,14 @@
   <link>https://lacupedas.lv/</link>
   <description>Automātiski savākti ziņu portālu raksti, kuros pieminēti lāču novērojumi Latvijā un pierobežā.</description>
   <language>lv</language>
-  <lastBuildDate>Mon, 07 Dec 2026 03:24:21 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 15:07:46 GMT</lastBuildDate>
+  <item>
+    <title>Valmieras novads rosina vienkāršot lāču likvidēšanas kārtību</title>
+    <link>https://www.lsm.lv/raksts/zinas/latvija/06.12.2026-valmieras-novads-rosina-vienkarsot-lacu-likvidesanas-kartibu.a674921/?utm_source=rss&amp;utm_campaign=rss&amp;utm_medium=links</link>
+    <guid isPermaLink="false">c60d8cb6225effb3</guid>
+    <pubDate>Sun, 06 Dec 2026 16:08:00 GMT</pubDate>
+    <source>LSM.lv</source>
+  </item>
   <item>
     <title>Cilvēki Valmieras novadā satraukti par arvien biežākiem lāča apciemojumiem</title>
     <link>https://www.lsm.lv/raksts/zinas/latvija/19.11.2026-cilveki-valmieras-novada-satraukti-par-arvien-biezakiem-laca-apciemojumiem.a672486/?utm_source=rss&amp;utm_campaign=rss&amp;utm_medium=links</link>
@@ -119,16 +126,16 @@
     <source>Ropažu novads</source>
   </item>
   <item>
-    <title>Ropažu novadā manīts lācis; aicinām iepazīties piesardzības pasākumiem</title>
-    <link>https://www.ropazi.lv/lv/jaunums/ropazu-novada-manits-lacis-aicinam-iepazities-piesardzibas-pasakumiem</link>
-    <guid isPermaLink="false">142eb447b4319319</guid>
+    <title>Ropažu novadā manīts lācis; aicinām iepazīties ar piesardzības pasākumiem</title>
+    <link>https://www.ropazi.lv/lv/jaunums/ropazu-novada-manits-lacis-aicinam-iepazities-ar-piesardzibas-pasakumiem</link>
+    <guid isPermaLink="false">9af3be1fd22309ef</guid>
     <pubDate>Mon, 07 Sep 2026 12:12:59 GMT</pubDate>
     <source>Ropažu novads</source>
   </item>
   <item>
-    <title>Ropažu novadā manīts lācis; aicinām iepazīties ar piesardzības pasākumiem</title>
-    <link>https://www.ropazi.lv/lv/jaunums/ropazu-novada-manits-lacis-aicinam-iepazities-ar-piesardzibas-pasakumiem</link>
-    <guid isPermaLink="false">9af3be1fd22309ef</guid>
+    <title>Ropažu novadā manīts lācis; aicinām iepazīties piesardzības pasākumiem</title>
+    <link>https://www.ropazi.lv/lv/jaunums/ropazu-novada-manits-lacis-aicinam-iepazities-piesardzibas-pasakumiem</link>
+    <guid isPermaLink="false">142eb447b4319319</guid>
     <pubDate>Mon, 07 Sep 2026 12:12:59 GMT</pubDate>
     <source>Ropažu novads</source>
   </item>
@@ -348,13 +355,6 @@
     <guid isPermaLink="false">9d9d8b681e4b5653</guid>
     <pubDate>Sun, 02 Aug 2026 16:06:00 GMT</pubDate>
     <source>ERR.ee</source>
-  </item>
-  <item>
-    <title>Lāču ģimene ieradusies iemēģināt Imantas veloceliņu</title>
-    <link>https://diena.lv/raksts/sestdiena/tuvplana-116/lacu-gimene-ieradusies-iemeginat-imantas-velocelinu?utm_source=rss&amp;utm_campaign=rss&amp;utm_medium=links</link>
-    <guid isPermaLink="false">326caa5e28c10cea</guid>
-    <pubDate>Fri, 31 Jul 2026 08:30:00 GMT</pubDate>
-    <source>Diena.lv</source>
   </item>
 </channel>
 </rss>
